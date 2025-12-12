@@ -148,6 +148,7 @@ if login():
 
 
 
+print("Thank you for using the Task Manager CLI Application.")
 
 
 
